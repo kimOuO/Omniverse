@@ -1,0 +1,153 @@
+#usda 1.0
+(
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Cube "Ground"
+    {
+        color3f[] primvars:displayColor = [(0.3, 0.5, 0.3)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (500, 1, 500)
+        double3 xformOp:translate = (0, -0.5, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "Building_A"
+    {
+        def Cube "Mesh"
+        {
+            color3f[] primvars:displayColor = [(0.6, 0.6, 0.6)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (60, 40, 60)
+            double3 xformOp:translate = (80, 20, 30)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "Building_B"
+    {
+        def Cube "Mesh"
+        {
+            color3f[] primvars:displayColor = [(0.5, 0.5, 0.7)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (40, 80, 100)
+            double3 xformOp:translate = (-70, 40, 50)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "Building_C"
+    {
+        def Cube "Mesh"
+        {
+            color3f[] primvars:displayColor = [(0.7, 0.6, 0.5)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (50, 30, 50)
+            double3 xformOp:translate = (30, 15, -80)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "gNB_1"
+    {
+        def Cylinder "Pole"
+        {
+            double height = 1
+            double radius = 1
+            float3 xformOp:scale = (1.5, 40, 1.5)
+            double3 xformOp:translate = (-120, 20, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Sphere "Antenna"
+        {
+            color3f[] primvars:displayColor = [(1, 0, 0)] (
+                interpolation = "constant"
+            )
+            double radius = 4
+            double3 xformOp:translate = (-120, 44, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "gNB_2"
+    {
+        def Cylinder "Pole"
+        {
+            double height = 1
+            double radius = 1
+            float3 xformOp:scale = (1.5, 40, 1.5)
+            double3 xformOp:translate = (150, 20, -50)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Sphere "Antenna"
+        {
+            color3f[] primvars:displayColor = [(0, 0, 1)] (
+                interpolation = "constant"
+            )
+            double radius = 4
+            double3 xformOp:translate = (150, 44, -50)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "gNB_3"
+    {
+        def Cylinder "Pole"
+        {
+            double height = 1
+            double radius = 1
+            float3 xformOp:scale = (1.5, 40, 1.5)
+            double3 xformOp:translate = (0, 20, 180)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Sphere "Antenna"
+        {
+            color3f[] primvars:displayColor = [(0, 1, 0)] (
+                interpolation = "constant"
+            )
+            double radius = 4
+            double3 xformOp:translate = (0, 44, 180)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "UE_1"
+    {
+        def Cube "Device"
+        {
+            color3f[] primvars:displayColor = [(1, 0.5, 0)] (
+                interpolation = "constant"
+            )
+            double size = 5
+            double3 xformOp:translate = (0, 4, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "UE_2"
+    {
+        def Cube "Device"
+        {
+            color3f[] primvars:displayColor = [(1, 0.5, 0)] (
+                interpolation = "constant"
+            )
+            double size = 5
+            double3 xformOp:translate = (50, 4, 50)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

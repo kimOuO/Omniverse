@@ -1,0 +1,350 @@
+{
+    "render_only_gnb": false,
+    "skip_buildings": false,
+    "gnb_visual_scale": 1.0,
+    "environment": {
+        "template_usd": "/home/mitlab/omniverse/USD_dataset/Scene_Templates_NVD@10011/Assets/Scenes/Templates/Basic/clean_cloudy_sky_and_floor.usd"
+    },
+    "ue_asset": {
+        "usd": "/home/mitlab/omniverse/USD_dataset/Characters_NVD@10012/Assets/Characters/Reallusion/ActorCore/Business_F_0002/business-f-0002.usd",
+        "target_height_m": 20.0
+    },
+    "ground": {
+        "size": [300, 300],
+        "position": [0, 0, 0]
+    },
+    "buildings": [
+        {
+            "name": "Building_01L",
+            "position": [-90, 0, -140],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_02L",
+            "position": [-90, 0, -120],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_03L",
+            "position": [-90, 0, -100],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_04L",
+            "position": [-90, 0, -80],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_05L",
+            "position": [-90, 0, -60],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_06L",
+            "position": [-90, 0, -40],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_07L",
+            "position": [-90, 0, -20],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_08L",
+            "position": [-90, 0, 0],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_09L",
+            "position": [-90, 0, 20],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_10L",
+            "position": [-90, 0, 40],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_11L",
+            "position": [-90, 0, 60],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_12L",
+            "position": [-90, 0, 80],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_13L",
+            "position": [-90, 0, 100],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_14L",
+            "position": [-90, 0, 120],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_15L",
+            "position": [-90, 0, 140],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+
+        {
+            "name": "Building_01R",
+            "position": [90, 0, -140],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_02R",
+            "position": [90, 0, -120],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_03R",
+            "position": [90, 0, -100],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_04R",
+            "position": [90, 0, -80],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_05R",
+            "position": [90, 0, -60],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_06R",
+            "position": [90, 0, -40],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_07R",
+            "position": [90, 0, -20],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_08R",
+            "position": [90, 0, 0],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_09R",
+            "position": [90, 0, 20],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_10R",
+            "position": [90, 0, 40],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_11R",
+            "position": [90, 0, 60],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_12R",
+            "position": [90, 0, 80],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_13R",
+            "position": [90, 0, 100],
+            "size": [70, 60, 70],
+            "color": [0.6, 0.6, 0.6],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone01/Revit_Brownstone01_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_14R",
+            "position": [90, 0, 120],
+            "size": [60, 90, 80],
+            "color": [0.55, 0.55, 0.7],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone02/Revit_Brownstone02_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        },
+        {
+            "name": "Building_15R",
+            "position": [90, 0, 140],
+            "size": [90, 55, 60],
+            "color": [0.7, 0.6, 0.5],
+            "material": "concrete",
+            "usd": "/home/mitlab/omniverse/USD_dataset/AECDemo_NVD@10012/Demos/AEC/BrownstoneDemo/Assets/Revit_Brownstone03/Revit_Brownstone03_Exterior.usd",
+            "target_height_m": 50.0,
+            "rotation_xyz_deg": [-90, 0, 0]
+        }
+    ],
+    "gnbs": [
+        {
+            "name": "gNB_1",
+            "position": [-148, 75, 0],
+            "scale": 1.15,
+            "frequency_ghz": 3.5,
+            "power_dbm": 43,
+            "color": [1.0, 0.0, 0.0]
+        },
+        {
+            "name": "gNB_2",
+            "position": [148, 75, 0],
+            "scale": 1.15,
+            "frequency_ghz": 3.5,
+            "power_dbm": 43,
+            "color": [0.0, 0.0, 1.0]
+        }
+    ],
+    "ues": [
+        {
+            "name": "UE_1",
+            "position": [0, 0.0, -20],
+            "color": [1.0, 0.5, 0.0]
+        },
+        {
+            "name": "UE_2",
+            "position": [0, 0.0, 20],
+            "color": [1.0, 0.5, 0.0],
+            "usd": "/home/mitlab/omniverse/USD_dataset/Characters_NVD@10012/Assets/Characters/Reallusion/ActorCore/Party_M_0001/party-m-0001.usd"
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+# SPDX-FileCopyrightText: Copyright (c) 2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: LicenseRef-NvidiaProprietary
+#
+# NVIDIA CORPORATION, its affiliates and licensors retain all intellectual
+# property and proprietary rights in and to this material, related
+# documentation and any modifications thereto. Any use, reproduction,
+# disclosure or distribution of this material and related documentation
+# without an express license agreement from NVIDIA CORPORATION or
+# its affiliates is strictly prohibited.
+
+[package]
+title = "RAN Scene Editor Streaming"
+version = "0.1.0"
+description = "Configuration for streaming deployments of RAN Scene Editor"
+keywords = ["experience", "app", "dev", "streaming"]
+template_name = "omni.streaming_configuration"
+
+[dependencies]
+"ran.scene.editor" = {}  # Application kit file
+"omni.kit.livestream.app" = {}  # Livestream extension
+"omni.services.livestream.webrtc" = {}  # Web client (provides browser UI at :8011)
+"omni.services.core" = {}  # HTTP services framework
+"omni.services.transport.server.http" = {}  # HTTP server
+
+[settings.app]
+fastShutdown = true
+name = "RAN Scene Editor Streaming"
+renderer.resolution.height = 704
+renderer.resolution.width = 1024
+window.height = 704
+window.width = 1024
+livestream.allowResize = true
+content.emptyStageOnStart = true
+
+[settings]
+rtx.post.aa.op = 3
+rtx.verifyDriverVersion.enabled = false
+app.runLoops.main.rateLimitEnabled = true
+app.runLoops.main.rateLimitFrequency = 60
+app.runLoops.rendering_0.rateLimitEnabled = true
+app.runLoops.rendering_0.rateLimitFrequency = 60
+exts."omni.kit.window.modifier.titlebar".titleVisible = false
+app.window.hideUi = false
+exts."omni.kit.livestream.app".primaryStream.allowDynamicResize = true
+
+[settings.app.extensions]
+registryEnabled = true
+supportedTargets.platform = []
+
+exclude = [
+    "omni.kit.developer.bundle",
+    "omni.kit.widget.cache_indicator",
+]
+
+[settings.app.exts]
+folders.'++' = [
+    "${app}/../exts",
+    "${app}/../apps",
+    "${app}/../extscache"
+]
+
+[settings.app.file]
+ignoreUnsavedOnExit = true
